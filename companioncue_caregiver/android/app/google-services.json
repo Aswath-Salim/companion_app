@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "825087374507",
+    "firebase_url": "https://companioncue-default-rtdb.firebaseio.com",
+    "project_id": "companioncue",
+    "storage_bucket": "companioncue.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825087374507:android:7410a9e591424f998673ee",
+        "android_client_info": {
+          "package_name": "com.example.companioncue_caregiver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWdgz3UMq7u0g6G37ClBp1M53GfTINSik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
